@@ -1,0 +1,24 @@
+<div class="container mt-4">
+  <h3 class="bg-info text-white p-2 rounded">TV Series</h3>
+
+  <table class="table table-striped mt-3">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Channel</th>
+        <th>Seasons</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of series; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td><a [href]="s.webpage" target="_blank">{{ s.name }}</a></td>
+        <td>{{ s.channel }}</td>
+        <td>{{ s.seasons }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="font-weight-bold">Seasons average: {{ seasonsAverage }}</p>
+</div>

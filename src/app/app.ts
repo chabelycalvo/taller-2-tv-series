@@ -1,11 +1,13 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { SeriesListComponent } from './series-list/series-list';
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  standalone: true,
+  imports: [SeriesListComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('tv-series');
+export class AppComponent {
+  title = 'tv-series';
 }
