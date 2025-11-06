@@ -1,13 +1,19 @@
 import { Component } from '@angular/core';
-import { SeriesListComponent } from './series-list/series-list';
+import { CommonModule } from '@angular/common';
+import { series } from './data';
+import { Serie } from './serie';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [SeriesListComponent],
+  imports: [CommonModule],
   templateUrl: './app.html',
-  styleUrl: './app.css'
 })
-export class AppComponent {
-  title = 'tv-series';
+export class App {
+  series = series;
+  selectedSerie: Serie | null = null;
+
+  selectSerie(s: Serie) {
+    this.selectedSerie = s;
+  }
 }
